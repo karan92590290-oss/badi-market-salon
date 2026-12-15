@@ -1,0 +1,57 @@
+<button type="submit">
+      BOOK THROUGH WHATSAPP
+    </button>
+
+  </form>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact" class="contact">
+  <div class="heading">
+    <h2>Contact <span class="gold">Us</span></h2>
+    <p>We are ready to serve you.</p>
+  </div>
+
+  <p>📍 Your Salon Address, Your City</p>
+  <p>📞 +91 XXXXXXXXXX</p>
+  <p>🕒 Opening Hours: 10 AM – 9 PM</p>
+</section>
+
+<footer>
+  <p>© 2026 Royal Look Salon. All Rights Reserved.</p>
+</footer>
+
+<script>
+document.getElementById("bookingForm")
+.addEventListener("submit", function(e) {
+
+  e.preventDefault();
+
+  const name = document.getElementById("name").value;
+  const phone = document.getElementById("phone").value;
+  const service = document.getElementById("service").value;
+  const date = document.getElementById("date").value;
+  const message = document.getElementById("message").value;
+
+  const salonNumber = "91XXXXXXXXXX";
+
+  const bookingMessage =
+    "Hello Royal Look Salon!" +
+    "\nName: " + name +
+    "\nPhone: " + phone +
+    "\nService: " + service +
+    "\nDate: " + date +
+    "\nMessage: " + message;
+
+  const whatsappURL =
+    "https://wa.me/" + salonNumber +
+    "?text=" + encodeURIComponent(bookingMessage);
+
+  window.open(whatsappURL, "_blank");
+
+});
+</script>
+
+</body>
+</html>
